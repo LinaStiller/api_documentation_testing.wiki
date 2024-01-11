@@ -26,3 +26,12 @@ As a developer using the Stripe API you can use it to
 - check balances e.g. on a credit card
 - create charges
 - check customers etc
+
+### Balance
+You can use the balance request to check the balance availiable on a credit card.
+
+`GET` operation is only possible for this request. 
+
+Endpoint for this operation: 
+
+`{{baseUrl}}/v1/balance`
