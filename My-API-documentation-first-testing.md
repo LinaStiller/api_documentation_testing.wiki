@@ -27,7 +27,7 @@ As a developer using the Stripe API you can use it to
 - create charges
 - check customers etc
 
-### Balance
+#### Balance
 You can use the balance request to check the balance availiable on a credit card.
 
 `GET` operation is only possible for this request. 
@@ -36,7 +36,7 @@ Endpoint for this operation:
 
 `{{baseUrl}}/v1/balance`
 
-### Responses
+#### Responses
 Responses will return standard codes.
 
 Response Code `200: OK`
