@@ -36,9 +36,10 @@ Endpoint for this operation:
 
 `{{baseUrl}}/v1/balance`
 
+### Responses
 Responses will return standard codes.
 
-Response Code 200: OK
+Response Code `200: OK`
 
 `{
   "object": "balance",
@@ -62,3 +63,19 @@ Response Code 200: OK
     }
   ]
 }`
+
+Response code: `400 Bad Request`
+
+`{
+    "error": {
+        "code": "parameter_unknown",
+        "doc_url": "https://stripe.com/docs/error-codes/parameter-unknown",
+        "message": "Received unknown parameter: parameter1",
+        "param": "parameter1",
+        "request_log_url": "https://dashboard.stripe.com/test/logs/req_EMihZLAVAuam3x?t=1704969178",
+        "type": "invalid_request_error"
+    }
+}`
+
+### Parameters:
+`Parameter1` - this is when you should use it; type; optional/mandatory; do we have prefixed values; enter an example
