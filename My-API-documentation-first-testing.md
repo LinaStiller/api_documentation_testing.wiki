@@ -1,0 +1,28 @@
+Testing technical writing
+
+# Sample Stripe API documentation
+## Introduction
+### What is Stripe;
+Ecommerce payment software 
+### What is this API about; 
+Use this API for ecommerce finance management
+## How to connect to the Stripe API
+To connect to the Stripe API, use https://api.stripe.com base URL.
+You also need to register for an account at stripe.com to be able to get full access.
+
+## How to authenticate to the Stripe API
+go to X do X to obtain the Stripe API key.
+Stripe API supports the following types of authentication
+- bearer token etc etc
+Give example of how it can look like.
+
+## Requests and responses of the Stripe API
+- The requests you can use
+- what you can expect as a response
+
+## Functionality
+### What you can do using the Stripe API
+As a developer using the Stripe API you can use it to 
+- check balances e.g. on a credit card
+- create charges
+- check customers etc
