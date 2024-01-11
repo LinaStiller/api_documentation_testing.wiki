@@ -35,3 +35,30 @@ You can use the balance request to check the balance availiable on a credit card
 Endpoint for this operation: 
 
 `{{baseUrl}}/v1/balance`
+
+Responses will return standard codes.
+
+Response Code 200: OK
+
+`{
+  "object": "balance",
+  "available": [
+    {
+      "amount": 0,
+      "currency": "sek",
+      "source_types": {
+        "card": 0
+      }
+    }
+  ],
+  "livemode": false,
+  "pending": [
+    {
+      "amount": 0,
+      "currency": "sek",
+      "source_types": {
+        "card": 0
+      }
+    }
+  ]
+}`
